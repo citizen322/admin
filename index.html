@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaming TG Admin — Портфолио</title>
+  <meta name="description" content="Администратор игровых Telegram-каналов: рост, модерация, интеграции, аналитика.">
+  <meta property="og:title" content="Gaming TG Admin — Портфолио">
+  <meta property="og:description" content="Администратор игровых Telegram-каналов: рост, модерация, интеграции, аналитика.">
+  <meta property="og:image" content="assets/og-image.png">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preload" href="assets/bg-grid.svg" as="image">
+  <link rel="preload" href="assets/logo.svg" as="image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="bgfx" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="container">
+    <a class="brand" href="#top" aria-label="На главную">
+      <img src="assets/logo.svg" alt="" width="36" height="36"/>
+      <span>GAME<span class="accent">KEEPER</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#services">Услуги</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#posts">Посты</a>
+      <a href="#terms">Условия</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts" class="cta">Контакты</a>
+    </nav>
+    <button id="theme" class="theme" aria-label="Переключить тему">◎</button>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero glass">
+      <div class="hero-text">
+        <p class="badge">Открыт к проектам • Gaming / Esports</p>
+        <h1 class="glitch" data-text="Админ игровых Telegram-каналов">
+          Админ игровых Telegram-каналов
+        </h1>
+        <p class="lead">
+          Запускаю и прокачиваю каналы по играм и киберспорту: от контент-плана и модерации до ростовых механик,
+          интеграций и глубокой аналитики. Без воды — только метрики и результат.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://t.me/your_handle" target="_blank" rel="noopener">Написать в Telegram</a>
+          <button class="button ghost" id="copyEmail" data-email="you@example.com">Скопировать email</button>
+        </div>
+        <ul class="stats">
+          <li><strong>1.2M+</strong><span>охват/мес</span></li>
+          <li><strong>12 000+</strong><span>подписчиков привлечено</span></li>
+          <li><strong>28%</strong><span>снижение CPM</span></li>
+          <li><strong>73%</strong><span>рост ER в кейсе</span></li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <img src="assets/avatar.svg" alt="Аватар администратора" class="avatar"/>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Что делаю</h2>
+      <div class="grid three">
+        <article class="card">
+          <h3>Модерация 24/7</h3>
+          <p>Фильтр спама, вежливое общение, правила, решения конфликтов. Боты, анти-флуд и анти-линк.</p>
+          <ul>
+            <li>Нулевой токсичный шум</li>
+            <li>Скрипты ответов</li>
+            <li>Эскалация по регламенту</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Контент-план</h3>
+          <p>Рубрики, постинг, визуал, кликабельные обложки, мемы. Геймификация и UGC-ивенты.</p>
+          <ul>
+            <li>Календарь публикаций</li>
+            <li>A/B заголовков</li>
+            <li>Гайды и подборки</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Рост и интеграции</h3>
+          <p>Кросс-пиар, взаимные, таргет, спецпроекты с паблишерами и стримерами.</p>
+          <ul>
+            <li>CPA/CPM оптимизация</li>
+            <li>Трекер источников</li>
+            <li>Анти-накрутка</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Аналитика</h3>
+          <p>ER, удержание, LTV от подписчика, UTM-разметка. Раз в неделю — отчет в цифрах.</p>
+          <ul>
+            <li>Дашборд в Sheets</li>
+            <li>Метрики постов</li>
+            <li>Гипотезы и выводы</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Рекламодателям</h3>
+          <p>Бриф, подача, оформление интеграций, пост-аналитика, медиакит.</p>
+          <ul>
+            <li>Прозрачные цифры</li>
+            <li>Кейсы с цифрами</li>
+            <li>Средний CPM ниже рынка</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Кризис-менеджмент</h3>
+          <p>Антикризисные сценарии, работа с негативом, стек готовых ответов, SLA.</p>
+          <ul>
+            <li>Командный чат</li>
+            <li>Отработка инфоповодов</li>
+            <li>PR-поддержка</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="posts" class="section">
+      <h2>Примеры постов</h2>
+      <p class="muted">Ниже — шаблоны и варианты, с которыми работаю. В каждом — чёткий CTA, читаемая верстка и понятная метрика успеха.</p>
+      <div class="grid three">
+        <article class="card case">
+          <img src="assets/post1.png" alt="Мем" />
+          <h3>Мем • шутер</h3>
+          <div class="post-body">
+            <p>Когда тиммейт снова AFK на 14-й минуте 😅</p>
+            <p>Твоя реакция? 👇</p>
+            <ul><li>🤡 — «Норм, затащим»</li><li>🔥 — «GG, перезахожу»</li></ul>
+            <p>#мемы #шутер</p>
+          </div>
+        </article>
+
+        <article class="card case">
+          <img src="assets/post2.png" alt="Гайд" />
+          <h3>Гайд • ранк ап</h3>
+          <div class="post-body">
+            <p><b>Как апнуть Diamond:</b></p>
+            <ol>
+              <li>Стабильный пул из 3 героев</li>
+              <li>Тайминг пауэрспайков</li>
+              <li>Вард/вижн 70% времени</li>
+            </ol>
+            <p>Сохранить пост, вернуться позже 🔖</p>
+            <p>#гайд #ранк</p>
+          </div>
+        </article>
+        
+        <!-- More posts... -->
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
